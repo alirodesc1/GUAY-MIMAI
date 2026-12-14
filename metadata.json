@@ -1,0 +1,6 @@
+{
+  "name": "GUAY MIMAI | F&B Management & BI",
+  "description": "Integrated restaurant management, purchasing, supplier intelligence, inventory, escandallos, menu engineering, forecasting, and financial control platform for GUAY MIMAI Madrid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
